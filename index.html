@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quick Loan Finder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">QuickLoan</h1>
+      <a href="#apply" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Apply Now</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-20 text-center">
+    <h2 class="text-4xl font-extrabold">Fast, Simple Loans Online</h2>
+    <p class="mt-4 text-lg">Get the cash you need — no hidden fees, no hassle.</p>
+    <a href="#apply" class="mt-6 inline-block bg-white text-blue-600 font-semibold px-6 py-3 rounded shadow hover:opacity-90">Start Application</a>
+  </section>
+
+  <!-- Features -->
+  <section class="max-w-6xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+    <div class="bg-white shadow rounded p-6">
+      <h3 class="font-semibold text-lg">Quick Approval</h3>
+      <p class="mt-2 text-gray-600">Most applications are reviewed in minutes.</p>
+    </div>
+    <div class="bg-white shadow rounded p-6">
+      <h3 class="font-semibold text-lg">Flexible Options</h3>
+      <p class="mt-2 text-gray-600">Choose repayment terms that fit your budget.</p>
+    </div>
+    <div class="bg-white shadow rounded p-6">
+      <h3 class="font-semibold text-lg">Secure Process</h3>
+      <p class="mt-2 text-gray-600">Your information is protected with bank-level security.</p>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section id="apply" class="bg-gray-100 py-16">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-2xl font-bold text-center">Apply for a Loan</h2>
+      <p class="text-center text-gray-600 mt-2">Fill out the form below and we’ll be in touch.</p>
+
+      <!-- Replace YOUR_FORM_ID with your Formspree ID -->
+      <form action="https://formspree.io/f/mldwqgje" method="POST" class="mt-8 bg-white p-6 rounded-lg shadow space-y-4">
+        
+        <div>
+          <label class="block text-sm font-medium">Full Name</label>
+          <input type="text" name="name" required class="mt-1 w-full p-2 border rounded"/>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium">Email</label>
+          <input type="email" name="email" required class="mt-1 w-full p-2 border rounded"/>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium">Phone</label>
+          <input type="tel" name="phone" required class="mt-1 w-full p-2 border rounded"/>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium">Loan Amount</label>
+          <input type="number" name="amount" min="100" step="100" required class="mt-1 w-full p-2 border rounded"/>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium">Message (Optional)</label>
+          <textarea name="message" rows="3" class="mt-1 w-full p-2 border rounded"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3 bg-blue-600 text-white font-semibold rounded hover:bg-blue-700">
+          Submit Application
+        </button>
+      </form>
+
+      <p class="mt-4 text-xs text-gray-500 text-center">We respect your privacy. Your information will only be used for loan processing purposes.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-16">
+    <div class="max-w-6xl mx-auto px-6 py-6 text-center text-gray-500 text-sm">
+      &copy; 2025 QuickLoan. All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
